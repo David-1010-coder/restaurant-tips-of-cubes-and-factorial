@@ -1,0 +1,1 @@
+# restaurant-tips-of-cubes-and-factorial
